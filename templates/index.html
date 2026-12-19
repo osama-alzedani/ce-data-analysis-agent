@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CE Data Analysis &amp; Decision Support System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <div>
+    <h1>CE Data Analysis &amp; Decision Support System</h1>
+    <p>An AI agent that analyzes Computer Engineering lab data from natural-language requests</p>
+  </div>
+  <span id="mode-badge" class="badge">Offline agent</span>
+</header>
+
+<div class="layout">
+  <aside>
+    <section>
+      <h3>Agent mode</h3>
+      <label class="radio"><input type="radio" name="mode" value="offline" checked> Offline (rule-based planner)</label>
+      <label class="radio"><input type="radio" name="mode" value="llm"> LLM agent (tool calling)</label>
+    </section>
+
+    <section id="llm-settings" hidden>
+      <h3>LLM settings</h3>
+      <label>Provider <select id="provider"></select></label>
+      <label>Base URL <input id="base-url" placeholder="https://…/v1"></label>
+      <label>API key <input id="api-key" type="password" placeholder="paste your key (not stored)"></label>
+      <label>Model <input id="model" list="model-list" placeholder="model name"></label>
+      <datalist id="model-list"></datalist>
+      <button type="button" id="load-models" class="ghost">Load models</button>
+      <small id="llm-status"></small>
+    </section>
+
+    <section>
+      <h3>Datasets</h3>
+      <ul id="datasets"></ul>
+      <label class="upload">+ Upload CSV<input type="file" id="upload" accept=".csv"></label>
+      <small id="upload-status"></small>
+    </section>
+  </aside>
+
+  <main>
+    <div id="examples">
+      <span>Try:</span>
+      <button class="chip">Analyze the performance of different microcontrollers</button>
+      <button class="chip">Compare the power consumption of these IoT devices</button>
+      <button class="chip">Identify the sensors with the highest failure rates</button>
+      <button class="chip">Generate a graph showing temperature variations</button>
+      <button class="chip">Find the laboratory equipment that requires maintenance</button>
+      <button class="chip">Calculate the average response time of each embedded system</button>
+    </div>
+    <div id="chat">
+      <div class="msg bot intro">Hello! Ask me a question about the lab datasets in English or Arabic. I will choose the right tools,
+        run the analysis and explain the results.</div>
+    </div>
+    <form id="ask">
+      <input id="q" autocomplete="off" placeholder="Ask about the lab data…">
+      <button type="submit">Send</button>
+    </form>
+  </main>
+</div>
+
+<script>
+  const PROVIDERS = {{ providers|tojson }};
+  const DEFAULTS = {{ defaults|tojson }};
+</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

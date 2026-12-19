@@ -1,0 +1,13 @@
+equipment_id,equipment,lab,last_maintenance,interval_days,usage_hours_since,max_usage_hours,error_reports
+EQ01,Digital Oscilloscope,Lab A,2026-03-10,180,610,800,0
+EQ02,Function Generator,Lab A,2026-08-01,180,220,800,0
+EQ03,DC Power Supply,Lab B,2026-06-15,180,790,900,1
+EQ04,Logic Analyzer,Lab B,2026-09-20,365,150,600,0
+EQ05,3D Printer,Maker Lab,2026-07-05,90,540,500,2
+EQ06,Soldering Station,Lab A,2026-10-01,120,260,400,0
+EQ07,Spectrum Analyzer,Lab C,2025-12-01,365,300,1000,0
+EQ08,Digital Multimeter Set,Lab B,2026-05-20,365,400,1500,3
+EQ09,PCB Milling Machine,Maker Lab,2026-06-12,120,280,300,1
+EQ10,Reflow Oven,Maker Lab,2026-09-01,180,120,400,0
+EQ11,Thermal Camera,Lab C,2026-02-15,365,90,500,0
+EQ12,Triple Bench Power Supply,Lab C,2026-04-10,180,870,900,0

@@ -1,0 +1,12 @@
+mcu,architecture,bits,clock_mhz,flash_kb,ram_kb,benchmark_score,avg_current_ma,wifi,bluetooth
+ATmega328P,AVR,8,16,32,2.0,7,9.0,No,No
+PIC16F877A,PIC,8,20,14,0.37,3,7.0,No,No
+MSP430G2553,MSP430,16,16,16,0.5,11,3.9,No,No
+ATSAMD21G18,Cortex-M0+,32,48,256,32.0,110,6.5,No,No
+STM32F103C8,Cortex-M3,32,72,64,20.0,190,24.0,No,No
+STM32F401RE,Cortex-M4F,32,84,512,96.0,285,11.0,No,No
+nRF52840,Cortex-M4F,32,64,1024,256.0,212,4.8,No,Yes
+RP2040,Cortex-M0+ (dual),32,133,2048,264.0,300,24.0,No,No
+ESP8266,Tensilica L106,32,80,4096,80.0,180,70.0,Yes,No
+ESP32-WROOM-32,Xtensa LX6 (dual),32,240,4096,520.0,600,115.0,Yes,Yes
+i.MX RT1062,Cortex-M7,32,600,2048,1024.0,3000,100.0,No,No

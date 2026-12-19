@@ -1,0 +1,11 @@
+device,protocol,power_source,voltage_v,active_current_ma,sleep_current_ua,duty_cycle_pct,battery_mah
+Wi-Fi Security Camera,Wi-Fi,Mains,5.0,350,0,100.0,0
+Smart Plug,Wi-Fi,Mains,3.3,75,0,100.0,0
+Smart Thermostat,Wi-Fi,Mains,3.3,95,0,100.0,0
+Air Quality Node,Wi-Fi,Battery,3.7,160,10,2.0,2000
+BLE Temperature Tag,BLE,Battery,3.0,8,2,1.0,220
+BLE Fitness Band,BLE,Battery,3.7,12,30,5.0,120
+Zigbee Door Sensor,Zigbee,Battery,3.0,25,3,0.1,220
+Zigbee Motion Sensor,Zigbee,Battery,3.0,22,6,0.4,1000
+LoRaWAN Soil Sensor,LoRaWAN,Battery,3.6,45,5,0.2,3600
+NB-IoT Water Meter,NB-IoT,Battery,3.6,120,5,0.1,8500
